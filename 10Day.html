@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors</title>
+    <style>
+        /* Element selecTor */
+        p{
+            border: 3px solid green;
+        }
+
+        /* Id Selector */
+          #rgb{
+            color: red;
+          }
+          #rgb2{
+            background-color: rgb(213, 240, 7);
+          }
+
+          /* Class selector */
+          .Sha1{
+            background-color: darkcyan;
+            color: whitesmoke;
+          }
+          .Sha0{
+            color: rgb(47, 0, 255) ;
+          }
+          
+          /* Grouping selector*/
+          footer, span{
+            background-color: black;
+            color: whitesmoke;
+          }
+    </style>
+</head>
+<body>
+    <h2>CSS Selectors</h2>
+    <p id="rgb">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Praesentium pariatur repellendus modi vel cum error amet deleniti repudiandae molestias corporis!</p>
+
+    <p id="rgb2" class="Sha0" >Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo, vel.</p>
+
+    <div>
+        <p class="Sha1">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eaque pariatur consequatur amet aspernatur nisi voluptas iste at optio nobis dolore error aperiam neque magni ducimus ipsam cupiditate fugit, autem possimus.</p>
+
+        <span>This is a span</span>
+    </div>
+    <footer>This is footer</footer>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Model</title>
+    <style>
+
+        *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body{
+            background-color: rgb(12, 62, 63);
+        }
+        .container{
+            background-color: rgb(173, 111, 231);
+            border: 3px solid rgb(195, 220, 113);
+            /*we can set padding for top, buttom, lert and right like this 
+            padding-top: 90px;
+            padding-bottom: 70px;
+            padding-left:30px ;*/
+
+            /* margin-top: 5px;
+            margin-bottom: 7px;
+            margin-left: 5px;
+            margin-right: 5px; */
+            
+           /* padding: 30px 30px 30px 30px; /* padding top-rigt button left;*/
+
+           padding: 30px  20px;    /*padding:y(top/buttom)  X(left/write);*/
+          /* margin: 30px  20px;   margin:y(top/buttom)  X(left/write);*/
+           
+            margin: 15px 20px;
+            
+            border-radius: 25px;
+
+            width: 500px;
+
+            
+        }
+    </style>
+</head>
+<body>
+     <div class="container">
+        <h2>This is My heading</h2>
+        <p id="first">
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rerum, obcaecati repudiandae dicta fugiat molestiae illum ad quis officiis quisquam voluptatem expedita eum veritatis? Odio ipsam reprehenderit veniam, quam totam obcaecati.
+        </p>
+     </div>
+
+     <div class="container">
+        <h2>This is My heading</h2>
+        <p id="second">
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rerum, obcaecati repudiandae dicta fugiat molestiae illum ad quis officiis quisquam voluptatem expedita eum veritatis? Odio ipsam reprehenderit veniam, quam totam obcaecati.
+        </p>
+     </div>
+
+     <div class="container">
+        <h2>This is My heading</h2>
+        <p id="third">
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rerum, obcaecati repudiandae dicta fugiat molestiae illum ad quis officiis quisquam voluptatem expedita eum veritatis? Odio ipsam reprehenderit veniam, quam totam obcaecati.
+        </p>
+     </div>
+</body>
+</html>
